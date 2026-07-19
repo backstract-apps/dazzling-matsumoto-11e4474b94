@@ -1,0 +1,13 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: dazzling-matsumoto-11e4474b94-srv
+  namespace: apps-prod
+spec:
+  selector:
+    app: dazzling-matsumoto-11e4474b94
+  ports:
+    - protocol: TCP
+      port: 80
+      targetPort: 7070
+  type: NodePort
